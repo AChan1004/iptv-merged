@@ -1,5 +1,5 @@
 {
-  "entries": 11657,
+  "entries": 11534,
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/sammy0101/hk-iptv-auto/refs/heads/main/hk_live.m3u",
@@ -13,13 +13,13 @@
     },
     {
       "source": "https://epg.pw/test_channels_hong_kong.m3u",
-      "entries": 41,
-      "added": 41
+      "entries": 67,
+      "added": 67
     },
     {
       "source": "https://iptv-org.github.io/iptv/index.m3u",
-      "entries": 11589,
-      "added": 11567
+      "entries": 11440,
+      "added": 11418
     }
   ]
 }
