@@ -1,5 +1,5 @@
 {
-  "entries": 11614,
+  "entries": 11588,
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/sammy0101/hk-iptv-auto/refs/heads/main/hk_live.m3u",
@@ -18,8 +18,8 @@
     },
     {
       "source": "https://iptv-org.github.io/iptv/index.m3u",
-      "entries": 11541,
-      "added": 11520
+      "entries": 11515,
+      "added": 11494
     }
   ]
 }
